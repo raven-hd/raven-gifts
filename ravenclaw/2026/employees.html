@@ -113,6 +113,7 @@
   .modal-card { display: flex; flex-direction: column; align-items: center; max-width: min(94vw, 860px); max-height: 94vh; }
   .modal img { display: block; max-width: min(88vw, 760px); max-height: 82vh; object-fit: contain; filter: drop-shadow(0 18px 32px rgba(0,0,0,.34)); }
   .modal-caption { margin-top: .75rem; padding: .35rem .85rem; color: var(--cream); font: 400 1.15rem "Yanone Kaffeesatz", sans-serif; letter-spacing: .035em; text-align: center; }
+  .modal-caption a { color: var(--cream); text-decoration-color: rgba(246,240,226,.5); text-underline-offset: .15em; }
   footer { position: relative; z-index: 2; padding: 1.1rem 1.5rem 1.25rem; color: #d9cdb4; text-align: center; font: 400 .98rem "Yanone Kaffeesatz", sans-serif; letter-spacing: .055em; background: var(--ink); border-top: 1px solid rgba(205,188,151,.35); }
   @media (max-width: 900px) {
     .header-inner, nav, .content-shell { width: min(100% - 2rem, 760px); }
@@ -135,21 +136,97 @@
 </head>
 
 <body>
-  <header><div class="header-inner"><h1>Сотрудники месяца</h1><p class="subtitle">Раздел откроется позже</p></div></header>
+  <header><div class="header-inner"><h1>Сотрудники месяца</h1><p class="subtitle">Значки на день Когтеврана 2026</p></div></header>
   <main>
     <nav aria-label="Навигация">
       <a href="index.html">Главная</a>
       <a href="stamps.html">Коллекция марок</a>
       <a href="vangogh.html">ВанКоги</a>
-      <span class="nav-disabled"><i class="fa-solid fa-lock" aria-hidden="true"></i><span>Сотрудники месяца</span></span>
+      <a href="employees.html" aria-current="page">Сотрудники месяца</a>
     </nav>
-    <section class="content-shell">
-      <div class="intro-card">
-        <span class="eyebrow">Закрытый раздел</span>
-        <h2><i class="fa-solid fa-lock employee-lock" aria-hidden="true"></i>Скоро откроется</h2>
-      </div>
-    </section>
-  </main>
+
+  <section class="gallery" aria-label="Значки сотрудников месяца">
+    <div class="row">
+      <img src="images/employees/08.webp" alt="Аммилия Миссаранд, 5 курс" class="stamp" loading="lazy" data-caption="Аммилия Миссаранд, 5 курс" style="--angle:-2.2deg;--lift:0px;--scale:0.98;">
+      <img src="images/employees/10.webp" alt="Айлин Берг, 3 курс" class="stamp" loading="lazy" data-caption="Айлин Берг, 3 курс" style="--angle:1.3deg;--lift:-5px;--scale:1.0;">
+      <img src="images/employees/14.webp" alt="Хелена Кейн, 3 курс" class="stamp" loading="lazy" data-caption="Хелена Кейн, 3 курс" style="--angle:-1.0deg;--lift:3px;--scale:0.97;">
+      <img src="images/employees/22.webp" alt="Шелия МакБрайд" class="stamp" loading="lazy" data-caption="Шелия МакБрайд" style="--angle:2.0deg;--lift:-2px;--scale:1.01;">
+      <img src="images/employees/24.webp" alt="Мерида Морграфт, 5 курс" class="stamp" loading="lazy" data-caption="Мерида Морграфт, 5 курс" style="--angle:-1.5deg;--lift:4px;--scale:0.99;">
+      <img src="images/employees/25.webp" alt="Блейк Эллингтон, 6 курс" class="stamp" loading="lazy" data-caption="Блейк Эллингтон, 6 курс" style="--angle:0.7deg;--lift:-3px;--scale:0.98;">
+    </div>
+    <div class="row">
+      <img src="images/employees/30.webp" alt="Беата Лавей, 4 курс" class="stamp" loading="lazy" data-caption="Беата Лавей, 4 курс" style="--angle:1.8deg;--lift:1px;--scale:1.0;">
+      <img src="images/employees/36.webp" alt="Julietta Helwell-de-Kur, 3 курс" class="stamp" loading="lazy" data-caption="Julietta Helwell-de-Kur, 3 курс" style="--angle:-0.8deg;--lift:-4px;--scale:0.97;">
+      <img src="images/employees/51.webp" alt="Grace Diamond-de-Kur" class="stamp" loading="lazy" data-caption="Grace Diamond-de-Kur" style="--angle:1.1deg;--lift:2px;--scale:1.01;">
+      <img src="images/employees/55.webp" alt="Gugo Helwell — главный лекарь" class="stamp" loading="lazy" data-caption="Gugo Helwell — главный лекарь" style="--angle:-1.7deg;--lift:0px;--scale:0.99;">
+      <img src="images/employees/56.webp" alt="Кевин Хоукин — Гриффиндор, 5 курс" class="stamp" loading="lazy" data-caption="Кевин Хоукин — Гриффиндор, 5 курс" style="--angle:0.5deg;--lift:-3px;--scale:0.98;">
+    </div>
+    <div class="row">
+      <img src="images/employees/57.webp" alt="Gabriela Garcia-de-Nile — Гриффиндор, 2 курс" class="stamp" loading="lazy" data-caption="Gabriela Garcia-de-Nile — Гриффиндор, 2 курс" data-link="https://dhog.org/journal/95/student/3921" style="--angle:1.5deg;--lift:3px;--scale:1.0;">
+      <img src="images/employees/58.webp" alt="William Jefferson" class="stamp" loading="lazy" data-caption="William Jefferson" style="--angle:-1.2deg;--lift:-1px;--scale:0.97;">
+      <img src="images/employees/59.webp" alt="Каталина Вульф — Слизерин, 6 курс" class="stamp" loading="lazy" data-caption="Каталина Вульф — Слизерин, 6 курс" data-link="https://dhog.org/journal/95/student/1570" style="--angle:0.9deg;--lift:4px;--scale:1.01;">
+      <img src="images/employees/60.webp" alt="Элайза Блекфорд — Слизерин, 4 курс" class="stamp" loading="lazy" data-caption="Элайза Блекфорд — Слизерин, 4 курс" data-link="https://dhog.org/journal/95/student/2886" style="--angle:-0.6deg;--lift:-2px;--scale:0.99;">
+      <img src="images/employees/61.webp" alt="Грэйс Грейлэнд — Пуффендуй, 6 курс" class="stamp" loading="lazy" data-caption="Грэйс Грейлэнд — Пуффендуй, 6 курс" data-link="https://dhog.org/journal/95/student/1238" style="--angle:1.7deg;--lift:1px;--scale:0.98;">
+    </div>
+    <div class="row">
+      <img src="images/employees/62.webp" alt="Naniel Esper — Пуффендуй, 5 курс" class="stamp" loading="lazy" data-caption="Naniel Esper — Пуффендуй, 5 курс" data-link="https://dhog.org/journal/95/student/1142" style="--angle:-1.4deg;--lift:-4px;--scale:1.0;">
+      <img src="images/employees/63.webp" alt="Энни Мур — декан Пуффендуя" class="stamp" loading="lazy" data-caption="Энни Мур — декан Пуффендуя" style="--angle:0.4deg;--lift:2px;--scale:0.97;">
+      <img src="images/employees/64.webp" alt="Marin Seafour — Пуффендуй, 5 курс" class="stamp" loading="lazy" data-caption="Marin Seafour — Пуффендуй, 5 курс" data-link="https://dhog.org/journal/95/student/1561" style="--angle:1.2deg;--lift:0px;--scale:1.01;">
+      <img src="images/employees/65.webp" alt="Венди Гренуй — Пуффендуй, 4 курс" class="stamp" loading="lazy" data-caption="Венди Гренуй — Пуффендуй, 4 курс" style="--angle:-0.9deg;--lift:-3px;--scale:0.99;">
+      <img src="images/employees/66.webp" alt="Ананель Коваль — Слизерин, 6 курс" class="stamp" loading="lazy" data-caption="Ананель Коваль — Слизерин, 6 курс" style="--angle:0.8deg;--lift:3px;--scale:0.98;">
+    </div>
+  </section>
+
+  <div class="modal" id="stampModal" aria-hidden="true">
+    <div class="modal-card">
+      <img id="modalImage" src="" alt="">
+      <div class="modal-caption" id="modalCaption"></div>
+    </div>
+  </div>
+
+</main>
   <footer>День Когтеврана 2026</footer>
+
+  <script>
+    const modal = document.getElementById('stampModal');
+    const modalImage = document.getElementById('modalImage');
+    const modalCaption = document.getElementById('modalCaption');
+
+    document.querySelectorAll('.stamp').forEach(stamp => {
+      stamp.addEventListener('click', () => {
+        modalImage.src = stamp.src;
+        modalImage.alt = stamp.alt;
+        const caption = stamp.dataset.caption || stamp.alt || '';
+        const link = stamp.dataset.link;
+        modalCaption.replaceChildren();
+        if (link) {
+          const a = document.createElement('a');
+          a.href = link;
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          a.textContent = caption;
+          modalCaption.append(a);
+        } else {
+          modalCaption.textContent = caption;
+        }
+        modal.classList.add('open');
+        modal.setAttribute('aria-hidden', 'false');
+      });
+    });
+
+    modal.addEventListener('click', () => {
+      modal.classList.remove('open');
+      modal.setAttribute('aria-hidden', 'true');
+      modalImage.src = '';
+    });
+
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && modal.classList.contains('open')) {
+        modal.classList.remove('open');
+        modal.setAttribute('aria-hidden', 'true');
+        modalImage.src = '';
+      }
+    });
+  </script>
 </body>
 </html>
